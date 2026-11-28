@@ -2,7 +2,7 @@
 
 I am a software developer, music producer, power lifter, and more! You'll rarely find my hands dormant. I strive to keep doing what I love through balance instead of quick fixes.
 
-I've had a passion for game dev my whole life. Before November of 2026, I primarily worked on mini-games within pre-existing games, such as Halo: Reach, Minecraft, and OpenRCT2. I've since released my first independently-published title, Tap Out Rush.
+I've had a passion for game dev my whole life. During my childhood and college years, I primarily worked on mini-games within pre-existing games, such as Halo: Reach, Minecraft, and OpenRCT2. Lately, I've been developing standalone games with Godot and Rust.
 
 ## Tap Out Rush
 
