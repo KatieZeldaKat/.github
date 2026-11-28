@@ -6,7 +6,7 @@ I've had a passion for game dev my whole life. Before November of 2026, I primar
 
 ## Tap Out Rush
 
-[![Tap Out Rush logo](images/tap-out-rush.webp)](https://queerkatgames.itch.io/tap-out-rush)
+[![Tap Out Rush logo](https://github.com/KatieZeldaKat/.github/blob/main/profile/images/tap-out-rush.webp?raw=true)](https://queerkatgames.itch.io/tap-out-rush)
 
 In 2021, I started work on a game which did *not* turn out to be Tap Out Rush. My perfectionism had stalled the project. I would work on it, feel like I was making progress, but then I would take a break after being disappointed with how the game didn't align with my vision. Something needed to change.
 
@@ -14,7 +14,7 @@ I aimed for a sweet spot of developing something I was passionate enough for, bu
 
 ## Spyro: Reignited Auto-Splitter
 
-[![Gameplay of Spyro with LiveSplit Druid on the side](images/spyro-reignited-auto-splitter.webp)](https://github.com/KatieZeldaKat/spyro-rt-autosplitter)
+[![Gameplay of Spyro with LiveSplit Druid on the side](https://github.com/KatieZeldaKat/.github/blob/main/profile/images/spyro-reignited-auto-splitter.webp?raw=true)](https://github.com/KatieZeldaKat/spyro-rt-autosplitter)
 
 The original auto-splitter for this game wasn't compatible with Linux, so I made my own version in Rust. I thoroughly tested this version against the version written in ASL to ensure full parity. It's also likely the cleanest code base I have written that's fully open-source.
 
@@ -22,7 +22,7 @@ This was the project that helped me to learn Rust. I've grown as a Rustacean sin
 
 ## Weight a Minute
 
-[![Weight a Minute website](images/weight-a-minute.webp)](https://github.com/KatieZeldaKat/weight-a-minute)
+[![Weight a Minute website](https://github.com/KatieZeldaKat/.github/blob/main/profile/images/weight-a-minute.webp?raw=true)](https://github.com/KatieZeldaKat/weight-a-minute)
 
 During the 60 seconds I give myself between sets at the gym, my mind often wanders, and I lose track of the number of sets I've already done. At first, I used a note-taking app and a timer to offload this mental tracking. However, even *this* wasn't enough. I would often either forget to mark a set as done or forget to start the next timer. What I needed was an all-in-one solution.
 
@@ -30,7 +30,7 @@ I created Weight a Minute with ease of use and simplicity as key design principl
 
 ## Hacker Hero
 
-[![HackerHero YouTube thumbnail](images/hacker-hero.webp)](https://youtu.be/1dAVuIKXBhk)
+[![HackerHero YouTube thumbnail](https://github.com/KatieZeldaKat/.github/blob/main/profile/images/hacker-hero.webp?raw=true)](https://youtu.be/1dAVuIKXBhk)
 
 Hacker Hero was the first game I professionally worked on. My team inherited a very buggy code base, with Unity spitting out errors faster than you could divide by zero. I took lead over the project and spent extra time over the summer break to refactor the code base. This got us back on track, allowing us to finish our portion of the game before the end of the semester.
 
